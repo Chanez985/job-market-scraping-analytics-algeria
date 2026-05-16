@@ -1,53 +1,12 @@
 # Job Market Scraping & Analytics – Algeria
 
-## Project Overview
-
-This project analyzes Data Analyst job offers in Algeria, with a focus on Algiers.
-
-The objective is to collect, clean and analyze job posting data in order to identify:
-- Most requested technical skills
-- Most common job titles
-- Companies recruiting data profiles
-- Tools required by employers such as SQL, Python, Power BI and Excel
-- Trends in junior data analyst job requirements
-
-## Business Value
-
-This project helps understand the Algerian data job market and provides actionable insights for candidates, recruiters and training institutions.
-
-## Main Steps
-
-1. Web scraping of public job postings
-2. Data cleaning and structuring
-3. Skills extraction from job descriptions
-4. Exploratory data analysis
-5. Interactive dashboard creation
-
-## Tools Used
-
-- Python
-- Pandas
-- BeautifulSoup
-- Requests
-- Plotly
-- Streamlit
-- Excel / CSV
-
-## Target Job Roles
-
-- Data Analyst
-- Business Analyst
-- BI Analyst
-- Reporting Analyst
-- Junior Data Scientist# Job Market Scraping & Analytics – Algeria
-
 ## Overview
 
 This project is a Data Analyst portfolio project focused on analyzing job market requirements for Data Analyst roles in Algeria.
 
 The project collects, cleans and analyzes job posting data in order to identify the most requested technical and business skills, especially for operational analytics, marketplace analytics, dashboarding and KPI reporting roles.
 
-The first case study is based on a Data Analyst job posting from Yassir, one of the leading super apps in the Maghreb region.
+The first case study is based on a Data Analyst job posting from **Yassir**, one of the leading super apps in the Maghreb region.
 
 ## Project Objective
 
@@ -123,61 +82,116 @@ job-market-scraping-analytics-algeria/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-Dashboard Preview
+```
+
+## Dashboard Preview
 
 The dashboard displays:
 
-Number of job postings analyzed
-Number of companies
-Number of locations
-Most requested skills
-Clean job postings dataset
-Business insights
-Key Insights
+- Number of job postings analyzed
+- Number of companies
+- Number of locations
+- Most requested skills
+- Clean job postings dataset
+- Business insights
+
+## Skills Frequency Chart
+
+![Top Requested Skills](outputs/figures/top_requested_skills.png)
+
+## Key Insights
 
 Based on the analyzed job posting, the Data Analyst role requires a combination of:
 
-Strong SQL skills for joins, aggregations and subqueries
-Python skills for data processing using pandas and numpy
-Advanced Excel or Google Sheets skills
-Dashboarding and data visualization tools
-KPI reporting and business-oriented analysis
-Automation and reporting capabilities
-Ability to transform business needs into actionable indicators
-How to Run the Project
-1. Clone the repository
-git clone https://github.com/your-username/job-market-scraping-analytics-algeria.git
+- Strong SQL skills for joins, aggregations and subqueries
+- Python skills for data processing using pandas and numpy
+- Advanced Excel or Google Sheets skills
+- Dashboarding and data visualization tools
+- KPI reporting and business-oriented analysis
+- Automation and reporting capabilities
+- Ability to transform business needs into actionable indicators
+
+## How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Chanez985/job-market-scraping-analytics-algeria.git
 cd job-market-scraping-analytics-algeria
-2. Create a virtual environment
+```
+
+### 2. Create a virtual environment
+
+```bash
 python -m venv venv
-3. Activate the environment
+```
+
+### 3. Activate the environment
 
 On Windows:
 
+```bash
 venv\Scripts\activate
-4. Install dependencies
+```
+
+### 4. Install dependencies
+
+```bash
 pip install -r requirements.txt
-5. Run the scraper
+```
+
+### 5. Run the scraper
+
+```bash
 python src/scraper.py
-6. Clean the data
+```
+
+### 6. Clean the data
+
+```bash
 python src/cleaning.py
-7. Run the analysis
+```
+
+### 7. Run the analysis
+
+```bash
 python src/analysis.py
-8. Launch the dashboard
+```
+
+### 8. Launch the dashboard
+
+```bash
 streamlit run dashboard/app.py
-Portfolio Value
+```
+
+## Portfolio Value
 
 This project demonstrates practical Data Analyst skills required in real business environments:
 
-Collecting data from public web pages
-Cleaning and structuring raw text data
-Extracting business-relevant information
-Creating analytical reports
-Building dashboards
-Communicating insights clearly
-Author
+- Collecting data from public web pages
+- Cleaning and structuring raw text data
+- Extracting business-relevant information
+- Creating analytical reports
+- Building dashboards
+- Communicating insights clearly
 
-Chinez Benidir
-Data Analyst | Business Analyst
+## Relevance to Data Analyst Roles
+
+This project is especially relevant for Data Analyst roles in:
+
+- Ride-hailing and mobility platforms
+- Delivery and logistics companies
+- Fintech and digital services
+- Telecom companies
+- E-commerce and marketplace businesses
+- Business intelligence and reporting teams
+
+## Author
+
+**Chinez Benidir**  
+Data Analyst | Business Analyst  
+ENSSEA – Data Science & Statistics  
+
+GitHub: [Chanez985](https://github.com/Chanez985)
 ENSSEA – Data Science & Statistics
 GitHub:Chanez985```text
