@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+beautifulsoup4
+lxml
+matplotlib
+plotly
+streamlit
+openpyxl
+python-dotenv

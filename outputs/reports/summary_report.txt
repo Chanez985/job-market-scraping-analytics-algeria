@@ -1,0 +1,25 @@
+Job Market Scraping & Analytics – Algeria
+==================================================
+
+Project Summary
+--------------------
+Total job postings analyzed: 1
+Number of companies: 1
+Number of locations: 1
+
+Top Requested Skills
+--------------------
+API: 1
+Anomaly Detection: 1
+Automation: 1
+Business Analysis: 1
+Dashboarding: 1
+Data Cleaning: 1
+Excel: 1
+Google Data Studio: 1
+KPI Reporting: 1
+Looker: 1
+
+Business Insight
+--------------------
+The analysis highlights the importance of SQL, Python, Excel, dashboarding, automation and KPI reporting for Data Analyst roles in Algeria. These skills are especially relevant for operational and marketplace-oriented companies.
