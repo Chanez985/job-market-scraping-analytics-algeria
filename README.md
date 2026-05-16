@@ -7,6 +7,11 @@ This project is a Data Analyst portfolio project focused on analyzing job market
 The project collects, cleans and analyzes job posting data in order to identify the most requested technical and business skills, especially for operational analytics, marketplace analytics, dashboarding and KPI reporting roles.
 
 The first case study is based on a Data Analyst job posting from **Yassir**, one of the leading super apps in the Maghreb region.
+## Live Demo
+
+The interactive Streamlit dashboard is available here:
+
+[Open the Live Dashboard](https://job-market-scraping-analytics-algeria-gfaeimxk9hlmrlucskbkdp.streamlit.app/)
 
 ## Project Objective
 
