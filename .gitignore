@@ -4,5 +4,3 @@ __pycache__/
 .env
 *.pyc
 data/raw/*.html
-data/raw/*.csv
-data/processed/*.csv
